@@ -1,0 +1,2 @@
+Nome: Bob
+Pontuacao Maxima: 500
